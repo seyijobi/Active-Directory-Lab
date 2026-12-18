@@ -32,3 +32,7 @@ Assistance: guided exercise, with troubleshooting hints and corrective steps. Ti
 Scenario: a fictional helpdesk employee transfers to Finance. The trainee removed the employee from SG-Helpdesk using the group Properties > Members interface and applied the change. Reopened the employee's Properties > Member Of and verified only Domain Users remained, including the primary group. The group itself was preserved. Existing sessions and actual resource access were not tested. Subsequent screenshot confirmed the employee's user object in the Finance OU alongside SG-Finance. Finance group membership and resource access have not been verified.
 
 Workplace relevance: remove obsolete role-based permissions during a transfer to maintain least privilege. Verify membership after saving, and test effective access separately when assigned resources exist. Assistance: guided; time not measured. Before and after screenshots retained privately.
+
+## Domain-wide account search
+
+Used ADUC Find at the domain root. An unfiltered Users, Contacts, and Groups search returned 59 items. Advanced criteria User > Logon Name > Present returned four results, all displayed as User. This filter finds accounts with a populated logon name. It does not establish the total number of user objects, enabled accounts or memberships. This is useful when locating employees across OUs. Guided exercise verified by screenshots.
