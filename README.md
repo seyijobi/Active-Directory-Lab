@@ -14,5 +14,9 @@ Created or managed a lab user and checked membership of the LabHelpdesk security
 ## Concepts
 A user represents an account, a computer represents a domain device, and a security group is used to assign permissions collectively.
 
+## Week 6 – GUI onboarding
+
+- [Helpdesk group membership and troubleshooting case study](02-active-directory/week-06-helpdesk-onboarding.md) (18 December 2026, directory membership verified with guidance).
+
 ## Further practice
 Group Policy deployment, delegated password resets and access troubleshooting. These are learning objectives, not claimed completed results.
