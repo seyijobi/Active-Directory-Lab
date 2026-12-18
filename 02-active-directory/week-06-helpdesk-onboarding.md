@@ -26,3 +26,9 @@ The final screenshot showed both Domain Users (primary group) and SG-Helpdesk (u
 Check the selected object and the object type in the picker before entering a name. An OU organises directory objects. Group membership must be assigned separately. In a workplace, confirm authorised access requirements before making changes.
 
 Assistance: guided exercise, with troubleshooting hints and corrective steps. Time taken: not measured. Before and after screenshots retained in the private training records.
+
+## Employee transfer – group removal
+
+Scenario: a fictional helpdesk employee transfers to Finance. The trainee removed the employee from SG-Helpdesk using the group Properties > Members interface and applied the change. Reopened the employee's Properties > Member Of and verified only Domain Users remained, including the primary group. The group itself was preserved. Existing sessions and actual resource access were not tested. The employee's OU move is pending.
+
+Workplace relevance: remove obsolete role-based permissions during a transfer to maintain least privilege. Verify membership after saving, and test effective access separately when assigned resources exist. Assistance: guided; time not measured. Before and after screenshots retained privately.
