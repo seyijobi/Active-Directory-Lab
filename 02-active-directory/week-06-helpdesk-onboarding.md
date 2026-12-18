@@ -29,6 +29,6 @@ Assistance: guided exercise, with troubleshooting hints and corrective steps. Ti
 
 ## Employee transfer – group removal
 
-Scenario: a fictional helpdesk employee transfers to Finance. The trainee removed the employee from SG-Helpdesk using the group Properties > Members interface and applied the change. Reopened the employee's Properties > Member Of and verified only Domain Users remained, including the primary group. The group itself was preserved. Existing sessions and actual resource access were not tested. The employee's OU move is pending.
+Scenario: a fictional helpdesk employee transfers to Finance. The trainee removed the employee from SG-Helpdesk using the group Properties > Members interface and applied the change. Reopened the employee's Properties > Member Of and verified only Domain Users remained, including the primary group. The group itself was preserved. Existing sessions and actual resource access were not tested. Subsequent screenshot confirmed the employee's user object in the Finance OU alongside SG-Finance. Finance group membership and resource access have not been verified.
 
 Workplace relevance: remove obsolete role-based permissions during a transfer to maintain least privilege. Verify membership after saving, and test effective access separately when assigned resources exist. Assistance: guided; time not measured. Before and after screenshots retained privately.
