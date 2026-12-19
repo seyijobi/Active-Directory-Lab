@@ -35,3 +35,7 @@ SRV-DC01 Security log filter 4740 returned zero events; 4625 returned 70 histori
 ## Full audit baseline restoration
 
 The complete effective audit listing revealed 14 other previously enabled subcategories had been disabled when the advanced audit GPO was introduced. Restored the original Success or Success and Failure settings across System, Logon/Logoff, Policy Change, Account Management and DS Access in the same GPO. After refresh, compared the complete audit listing to the initial baseline. All original settings matched, with only the intended additional failure auditing for Kerberos Authentication Service and Credential Validation. Guided configuration and verification; lockout retest pending. Lesson: capture and compare the whole effective policy before and after changes.
+
+## Retest – confirmed lockout
+
+After audit restoration, the domain controller recorded event 4740 at 11:44:45 UTC and later event 4771 at 11:45:00 UTC on 19 December. Both identified the fictional employee. Event 4740 XML TargetDomainName showed WIN11-01 (caller computer in this event), and event 4771 showed source address 192.168.50.21 and status 0x12 (restricted/revoked client credentials). This confirms the account locked in the retest and failure auditing recorded the authentication rejection. Earlier unsuccessful searches remain historical findings. Manual unlock and fresh sign-in after this retest are pending. Screenshots retained privately; identifiers excluded from public write-up.
