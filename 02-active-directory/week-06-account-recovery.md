@@ -27,3 +27,7 @@ Assistance: guided. Time taken: not measured. Before/after screenshots retained 
 ## Follow-up log investigation
 
 SRV-DC01 Security log filter 4740 returned zero events; 4625 returned 70 historical failures. Latest inspected event identified a local client account, NTLM network logon, status 0xC000006D and substatus 0xC0000064. It was unrelated to the simulated employee incident. The trainee reported no matching employee entry in client 4625 or server 4771/4776 searches. Effective lockout policy and auditing require further verification. No lockout incident claimed.
+
+## Effective policy and audit correction
+
+`Get-ADDefaultDomainPasswordPolicy` verified threshold 5, duration 15 minutes and observation window 15 minutes. `auditpol /get /category:*` showed Credential Validation and Kerberos Authentication Service were Success only, limiting failed-authentication evidence. Enabled Success and Failure for both in Default Domain Controllers Policy > Advanced Audit Policy Configuration > Account Logon. After refresh, effective audit output showed both enabled but Kerberos Service Ticket Operations changed from Success to No Auditing. Restored Success for this subcategory and verified the final Account Logon output matched the intended settings. Guided work; full audit categories and a new lockout event remain to be verified.
