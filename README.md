@@ -24,5 +24,7 @@ A user represents an account, a computer represents a domain device, and a secur
 
 - [Remote Windows session management](02-active-directory/week-06-remote-session-management.md) (19 December 2026, remote query verified).
 
+- [Employee offboarding and sign-in denial](02-active-directory/week-06-offboarding.md) (19 December 2026, guided).
+
 ## Further practice
 Group Policy deployment, delegated password resets and access troubleshooting. These are learning objectives, not claimed completed results.
