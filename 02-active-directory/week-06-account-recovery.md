@@ -1,0 +1,25 @@
+# Week 6 – Account lockout policy and sign-in recovery
+
+19 December 2026
+
+## Issue and impact
+Simulated failed sign-in attempts for a fictional employee. Access to the Windows 11 session was interrupted.
+
+## Investigation
+In Group Policy Management, inspected Default Domain Policy > Computer Configuration > Policies > Windows Settings > Security Settings > Account Policies > Account Lockout Policy. Initial threshold was zero and duration/reset interval were undefined. Configured threshold 5, duration 15 minutes and reset interval 15 minutes. Administrator account lockout also displayed Enabled. A policy backup was advised but not evidenced. Ran `gpupdate /force` on the domain controller; computer and user policy refresh both succeeded.
+
+On the client, Windows displayed Invalid credentials, delaying next attempt. This demonstrates failed authentication and a delay. No explicit locked-account message or domain controller lockout event was captured, so actual lockout was not independently verified.
+
+## Recovery
+1. Opened the fictional employee's account properties in ADUC.
+2. Selected Unlock account; screenshot showed the checkbox selected and password change at next logon enabled.
+3. Applied the change as instructed and reported a password reset.
+4. Signed in on the client and completed the password change prompt, as reported.
+
+## Verification
+Final screenshot shows the employee's Windows desktop and account name. Sign-in recovery verified; whether the account was locked and whether unlocking alone resolved the issue remain unconfirmed.
+
+## Prevention and learning
+Check the exact sign-in error and account status before choosing a reset or unlock. The domain controller Security log can be checked for lockout event 4740. Investigate stale credentials if lockouts recur. Use approved identity verification before changing accounts. Changes to domain-wide policy require approval and a rollback plan in production.
+
+Assistance: guided. Time taken: not measured. Before/after screenshots retained privately.
