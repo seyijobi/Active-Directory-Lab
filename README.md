@@ -18,5 +18,7 @@ A user represents an account, a computer represents a domain device, and a secur
 
 - [Helpdesk group membership and troubleshooting case study](02-active-directory/week-06-helpdesk-onboarding.md) (18 December 2026, directory membership verified with guidance).
 
+- [Password reset and client sign-in](02-active-directory/week-06-password-reset.md) (18–19 December 2026, guided).
+
 ## Further practice
 Group Policy deployment, delegated password resets and access troubleshooting. These are learning objectives, not claimed completed results.
