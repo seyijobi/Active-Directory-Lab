@@ -20,3 +20,5 @@ Follow the authorised departure process, document the prior permissions, revoke 
 ## Follow-up verification
 
 On 19 December, inspection of SG-Finance during Week 7 showed both the enabled Finance test user and the disabled offboarded employee still listed as members. Earlier Member Of screenshot had Apply enabled, so the group change was not confirmed as saved. Cause of the persistent membership is unverified. New sign-in denial remains verified. Remove the disabled user's group membership and reopen group properties to verify the change.
+
+Corrective action: removed the disabled employee from SG-Finance, applied and reopened group properties. Final Members screenshot listed only the enabled Finance test user and Apply was disabled. Group removal verified. Account remains disabled. Guided correction.
