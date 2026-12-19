@@ -31,3 +31,7 @@ SRV-DC01 Security log filter 4740 returned zero events; 4625 returned 70 histori
 ## Effective policy and audit correction
 
 `Get-ADDefaultDomainPasswordPolicy` verified threshold 5, duration 15 minutes and observation window 15 minutes. `auditpol /get /category:*` showed Credential Validation and Kerberos Authentication Service were Success only, limiting failed-authentication evidence. Enabled Success and Failure for both in Default Domain Controllers Policy > Advanced Audit Policy Configuration > Account Logon. After refresh, effective audit output showed both enabled but Kerberos Service Ticket Operations changed from Success to No Auditing. Restored Success for this subcategory and verified the final Account Logon output matched the intended settings. Guided work; full audit categories and a new lockout event remain to be verified.
+
+## Full audit baseline restoration
+
+The complete effective audit listing revealed 14 other previously enabled subcategories had been disabled when the advanced audit GPO was introduced. Restored the original Success or Success and Failure settings across System, Logon/Logoff, Policy Change, Account Management and DS Access in the same GPO. After refresh, compared the complete audit listing to the initial baseline. All original settings matched, with only the intended additional failure auditing for Kerberos Authentication Service and Credential Validation. Guided configuration and verification; lockout retest pending. Lesson: capture and compare the whole effective policy before and after changes.
