@@ -22,5 +22,7 @@ A user represents an account, a computer represents a domain device, and a secur
 
 - [Account recovery and lockout policy](02-active-directory/week-06-account-recovery.md) (19 December 2026, sign-in recovery verified).
 
+- [Remote Windows session management](02-active-directory/week-06-remote-session-management.md) (19 December 2026, remote query verified).
+
 ## Further practice
 Group Policy deployment, delegated password resets and access troubleshooting. These are learning objectives, not claimed completed results.
