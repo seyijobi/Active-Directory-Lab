@@ -28,5 +28,9 @@ A user represents an account, a computer represents a domain device, and a secur
 
 - [Week 6 journal and assessment](10-weekly-journal/week-06.md).
 
+## Week 7 – Group Policy and permissions
+
+- [Finance drive mapping policy inspection](03-group-policy/week-07-finance-drive.md) (existing configuration verified, client testing pending).
+
 ## Further practice
 Group Policy deployment, delegated password resets and access troubleshooting. These are learning objectives, not claimed completed results.
