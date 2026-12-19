@@ -26,3 +26,7 @@ Simulated HR approval to withdraw the user's temporary direct permission. Remove
 Created SG-HR in the Human Resources OU following a goal-only prompt specifying Global and Security. Screenshot confirms security group and location; Global scope was requested but not independently shown. HR group permissions and test user remain pending.
 
 Created fictional HR user in Human Resources OU and added to SG-HR following a goal-only prompt. Reopened Member Of screenshot showed Domain Users and SG-HR with Apply disabled. Account configuration and group membership demonstrated without further procedural assistance; temporary-password setting and login not independently verified. Group-based folder permission assignment pending.
+
+## Group-based access test
+
+Added SG-HR to NTFS ACL; initial entry was read-only. Corrected to Allow Modify, applying to folder, subfolders and files, and reopened advanced permissions to verify. Existing administrative permissions preserved. On client under the instructed HR test user, opened the HR UNC path, screenshot showed a new text file (1 KB). Subsequent Finance UNC path returned explicit permission denied while HR file remained visible. User acknowledged manual G: mapping instructions; actual mapped drive screenshot and edit/rename/delete results were not captured. Positive HR access and negative Finance access evidenced; automatic HR mapping pending.
