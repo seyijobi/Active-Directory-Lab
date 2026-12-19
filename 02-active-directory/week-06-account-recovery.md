@@ -39,3 +39,7 @@ The complete effective audit listing revealed 14 other previously enabled subcat
 ## Retest – confirmed lockout
 
 After audit restoration, the domain controller recorded event 4740 at 11:44:45 UTC and later event 4771 at 11:45:00 UTC on 19 December. Both identified the fictional employee. Event 4740 XML TargetDomainName showed WIN11-01 (caller computer in this event), and event 4771 showed source address 192.168.50.21 and status 0x12 (restricted/revoked client credentials). This confirms the account locked in the retest and failure auditing recorded the authentication rejection. Earlier unsuccessful searches remain historical findings. Manual unlock and fresh sign-in after this retest are pending. Screenshots retained privately; identifiers excluded from public write-up.
+
+## Final manual recovery – verified
+
+At 13:12 UK time, ADUC Account tab explicitly showed the fictional employee was currently locked out. Following the manual unlock steps (select Unlock account, apply and confirm), at 13:15 the Windows desktop displayed the employee's name. Recovery within roughly three minutes of the locked-state screenshot is consistent with manual unlock before the 15-minute automatic timeout. Existing-password sign-in was the instructed procedure; no new reset was required or reported. Guided task. Before/after evidence retained privately. Lockout and sign-in recovery exercise complete.
