@@ -24,3 +24,5 @@ Simulated HR approval to withdraw the user's temporary direct permission. Remove
 ## Group-based access preparation
 
 Created SG-HR in the Human Resources OU following a goal-only prompt specifying Global and Security. Screenshot confirms security group and location; Global scope was requested but not independently shown. HR group permissions and test user remain pending.
+
+Created fictional HR user in Human Resources OU and added to SG-HR following a goal-only prompt. Reopened Member Of screenshot showed Domain Users and SG-HR with Apply disabled. Account configuration and group membership demonstrated without further procedural assistance; temporary-password setting and login not independently verified. Group-based folder permission assignment pending.
