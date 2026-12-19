@@ -1,0 +1,18 @@
+# Week 7 – HR folder direct permission investigation
+
+19 December 2026
+
+## Scenario
+A Finance test user could open the HR network drive. Investigated whether the access came from group membership or a direct permission.
+
+## Evidence
+- Client Explorer opened HR (G:), showing an empty folder.
+- ADUC Member Of showed Domain Users and SG-Finance only.
+- Server share path `C:\CompanyShares\HR`: explicit NTFS Allow Full control for individual Finance test user, applying to folder, subfolders and files. SYSTEM and administrative principals also had full control.
+- Share permissions showed Everyone and Administrators Full Control.
+- Effective Access for the Finance test user showed Full control including read, create, delete, permissions changes and ownership.
+
+## Diagnosis
+The direct NTFS grant explains the access despite absence of departmental group membership. Both share and NTFS permission layers must be reviewed. The direct grant may be an existing lab exception; no access changes were made during inspection. Next exercise will simulate an authorised revocation of the exception and verify access denial.
+
+Guided troubleshooting. Time not measured. Screenshots retained privately.
