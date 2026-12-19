@@ -34,5 +34,7 @@ A user represents an account, a computer represents a domain device, and a secur
 
 - [HR direct permission investigation and revocation](04-troubleshooting-case-studies/week-07-hr-direct-permission.md) (guided, access denial verified).
 
+- [Automatic HR drive mapping and Group Policy verification](03-group-policy/week-07-hr-drive-mapping.md) (guided, applied policy and mapped drive verified).
+
 ## Further practice
 Group Policy deployment, delegated password resets and access troubleshooting. These are learning objectives, not claimed completed results.
