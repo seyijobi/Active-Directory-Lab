@@ -23,3 +23,7 @@ Final screenshot shows the employee's Windows desktop and account name. Sign-in 
 Check the exact sign-in error and account status before choosing a reset or unlock. The domain controller Security log can be checked for lockout event 4740. Investigate stale credentials if lockouts recur. Use approved identity verification before changing accounts. Changes to domain-wide policy require approval and a rollback plan in production.
 
 Assistance: guided. Time taken: not measured. Before/after screenshots retained privately.
+
+## Follow-up log investigation
+
+SRV-DC01 Security log filter 4740 returned zero events; 4625 returned 70 historical failures. Latest inspected event identified a local client account, NTLM network logon, status 0xC000006D and substatus 0xC0000064. It was unrelated to the simulated employee incident. The trainee reported no matching employee entry in client 4625 or server 4771/4776 searches. Effective lockout policy and auditing require further verification. No lockout incident claimed.
