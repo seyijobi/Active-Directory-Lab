@@ -16,3 +16,7 @@ The Member Of screenshot showed only Domain Users, with Apply available before t
 
 ## Workplace application
 Follow the authorised departure process, document the prior permissions, revoke access, terminate active sessions where appropriate, preserve required records and verify the result. Retain or delete accounts according to policy. Assistance: guided. Duration not measured. Before/after screenshots retained privately.
+
+## Follow-up verification
+
+On 19 December, inspection of SG-Finance during Week 7 showed both the enabled Finance test user and the disabled offboarded employee still listed as members. Earlier Member Of screenshot had Apply enabled, so the group change was not confirmed as saved. Cause of the persistent membership is unverified. New sign-in denial remains verified. Remove the disabled user's group membership and reopen group properties to verify the change.
