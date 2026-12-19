@@ -20,3 +20,7 @@ Guided troubleshooting. Time not measured. Screenshots retained privately.
 ## Fix and verification
 
 Simulated HR approval to withdraw the user's temporary direct permission. Removed only the user's explicit NTFS entry, preserving SYSTEM and administrator permissions. Screenshot of the HR folder permissions showed the remaining three administrative entries. Reopened HR from the client: an explicit network access-denied message appeared. Finance test files were visible behind the dialog, supporting continued Finance access. Before/after screenshot evidence retained privately. Guided. Lesson: inspect effective access and direct grants when group membership alone does not explain access, then validate both denied and retained access.
+
+## Group-based access preparation
+
+Created SG-HR in the Human Resources OU following a goal-only prompt specifying Global and Security. Screenshot confirms security group and location; Global scope was requested but not independently shown. HR group permissions and test user remain pending.
