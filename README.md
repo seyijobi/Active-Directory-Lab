@@ -26,5 +26,7 @@ A user represents an account, a computer represents a domain device, and a secur
 
 - [Employee offboarding and sign-in denial](02-active-directory/week-06-offboarding.md) (19 December 2026, guided).
 
+- [Week 6 journal and assessment](10-weekly-journal/week-06.md).
+
 ## Further practice
 Group Policy deployment, delegated password resets and access troubleshooting. These are learning objectives, not claimed completed results.
