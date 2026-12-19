@@ -15,3 +15,7 @@ Enabled PowerShell remoting on the isolated client. Reviewed enabled WinRM firew
 
 ## Learning
 A disconnected session can continue to exist. Identify the correct session, obtain authorisation, and confirm unsaved work is protected before ending it. In the workplace, a dedicated management workstation or approved remote support platform is preferable to routine management from a domain controller. Use narrowly scoped firewall rules. Assistance: guided; time not measured. Evidence retained privately.
+
+## Graphical remote administration
+
+An initial Remote Desktop Connection attempt failed. After guidance to inspect Remote Desktop settings, the trainee reported a successful remote sign-in. Screenshot showed `hostname` returned WIN11-01 and `whoami` returned the lab domain administrator account. The exact configuration change and RDP connection banner were not captured. Graphical sign-in reported and destination/account verified. In production, use a delegated administrator account and an approved access path. Guided exercise.
