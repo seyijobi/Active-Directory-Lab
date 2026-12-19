@@ -32,5 +32,7 @@ A user represents an account, a computer represents a domain device, and a secur
 
 - [Finance drive mapping policy inspection](03-group-policy/week-07-finance-drive.md) (existing configuration verified, client testing pending).
 
+- [HR direct permission investigation and revocation](04-troubleshooting-case-studies/week-07-hr-direct-permission.md) (guided, access denial verified).
+
 ## Further practice
 Group Policy deployment, delegated password resets and access troubleshooting. These are learning objectives, not claimed completed results.
