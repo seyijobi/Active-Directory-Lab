@@ -40,5 +40,7 @@ A user represents an account, a computer represents a domain device, and a secur
 
 - [Company policy share and read-only permissions](03-group-policy/week-07-read-only-share.md) (guided, ACL verified and user-reported access tests).
 
+- [Week 7 journal and assessment](10-weekly-journal/week-07.md) (88% knowledge assessment, practical gate met with guidance).
+
 ## Further practice
 Group Policy deployment, delegated password resets and access troubleshooting. These are learning objectives, not claimed completed results.
