@@ -38,5 +38,7 @@ A user represents an account, a computer represents a domain device, and a secur
 
 - [Missing HR drive troubleshooting case](04-troubleshooting-case-studies/week-07-missing-hr-drive.md) · [Week 7 ticket log](05-ticket-log/week-07-ticket-log.md).
 
+- [Company policy share and read-only permissions](03-group-policy/week-07-read-only-share.md) (guided, ACL verified and user-reported access tests).
+
 ## Further practice
 Group Policy deployment, delegated password resets and access troubleshooting. These are learning objectives, not claimed completed results.
